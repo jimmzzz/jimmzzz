@@ -1,4 +1,13 @@
-## Hi there 👋
+## hey! 👋 I'm Tom, a Frontend engineer from Prague! 🇨🇿 
+
+- 🎨 I build beautiful, fast, and accessible websites & web apps using Vue, React, Nuxt, Tailwind, Node(Express)!
+- 🔍 Need a custom web app, smooth API integration, or better site performance? Explore my portfolio and services to see how we can grow your business! 📈 🔮
+- 💼 Currently helping build the design system at Phrase.com. 🚀 🔥
+- 📫 💬 I'm always open to new opportunities and tech chats. Drop me an email or find me on LinkedIn & GitHub! ✉️ 🤝
+
+- 🌐 	[www.hendrych.io](http://www.hendrych.io)
+
+- 🌱 I’m currently learning AI agents development
 
 <!--
 **jimmzzz/jimmzzz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
