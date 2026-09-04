@@ -12,6 +12,7 @@ My hobbies:
 - Gym
 - Plants
 - Beer
+- Investing
 
 <!--
 **jimmzzz/jimmzzz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
