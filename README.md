@@ -57,9 +57,9 @@ Practices:     Design systems, accessibility, UI/UX principles
 
 ### Currently
 
-🎯 Also open to **Senior Frontend Engineer / Full-stack Engineer** roles. 
-🌱 Currently learning AI agent development, also on the way to becoming a full-stack developer. 
-🌍 Based in Prague, Czech Republic  
+🎯 Also open to **Senior Frontend Engineer / Full-stack Engineer** roles.  
+🌱 Currently learning AI agent development, also on the way to becoming a full-stack developer.  
+🌍 Based in Prague, Czech Republic. 
 
 ---
 
