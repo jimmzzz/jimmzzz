@@ -41,6 +41,7 @@ Languages:     JavaScript, TypeScript, HTML, CSS
 Frontend:      React, Vue, Nuxt, Next, TailwindCSS
 Backend:       Node.js, Express.js
 Data:          MongoDB, PostgreSQL
+Testing:       Vitest, Jest, Cypress
 Cloud/DevOps:  Docker, GitHub Actions, AWS (basics)
 AI Tools:      Claude Code, Codex
 Practices:     Design systems, accessibility, UI/UX principles
